@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f6">
+  <meta name="description" content="A little pink scrapbook made with love for our sixth monthsary.">
+  <title>Six Months of Us ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <button class="music-pill" id="musicBtn" type="button" aria-pressed="false" title="Play or pause our song">
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span id="musicLabel">Play</span>
+  </button>
+  <audio id="bgMusic" src="Sure Thing.mp3" loop preload="none"></audio>
+
+  <main>
+    <section class="screen gate active" id="gate">
+      <div class="gate-kicker"><span class="tiny-flower">✿</span> A KEEPSAKE MADE FOR YOU <span class="tiny-flower">✿</span></div>
+      <div class="cover-shell">
+        <div class="cover-stamp">VOL. 06 <span>♡</span> 2026</div>
+        <div class="cover-illustration" aria-hidden="true">
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+          <span class="cover-flower flower-a">✿</span><span class="cover-flower flower-b">✿</span>
+          <span class="cover-heart">♥</span>
+          <div class="cover-title-art">six months<br><em>of us</em></div>
+          <span class="cover-caption">a story still being written</span>
+        </div>
+        <p class="overline">TO MY FAVORITE PERSON</p>
+        <h1 class="gate-title">For you<br><em>baby ko.</em></h1>
+        <p class="gate-copy">A little place filled with pieces of us, words I hope you keep, and reminders of how loved you are.</p>
+        <div class="ornament"><span></span> ♡ <span></span></div>
+        <form id="unlockForm" class="unlock-form">
+          <label for="dateInput">Our special date is the little key.</label>
+          <input id="dateInput" class="date-input" type="text" inputmode="text" autocomplete="off" placeholder="MM / DD / YYYY">
+          <button class="primary-btn" type="submit">Open your surprise <span>↗</span></button>
+          <p class="gate-status" id="gateMsg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="cover-footer"><span>HANDMADE WITH LOVE</span><span>ALWAYS YOURS ♡</span></div>
+      </div>
+      <p class="gate-footnote">take your time, mahal. this is all for you.</p>
+    </section>
+
+    <section class="screen scrapbook" id="journey">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Our scrapbook home" id="homeMark">our little archive <span>♡</span></a>
+        <div class="topbar-right">
+          <span class="edition">THE SIX MONTH EDITION</span>
+          <span class="live-heart" aria-hidden="true">♥</span>
+        </div>
+      </header>
+
+      <section class="journey-intro">
+        <p class="overline">A LOVE NOTE IN SEVEN LITTLE CHAPTERS</p>
+        <h2>Our story, <em>so far.</em></h2>
+        <p>Turn the pages slowly. There's no rush when it's about us baby.</p>
+      </section>
+
+      <nav class="chapter-track" aria-label="Scrapbook chapters">
+        <div class="track-line"><span id="progressFill"></span></div>
+        <div class="track-dots" id="progressDots"></div>
+      </nav>
+
+      <article class="paper-page" id="paperPage">
+        <div class="paper-decoration decor-left">✿</div>
+        <div class="paper-decoration decor-right">♡</div>
+        <div class="paper-topline"><span id="chapterLabel">CHAPTER 01</span><span id="pageNumber">01 / 07</span></div>
+        <div id="slideContent" aria-live="polite"></div>
+        <div class="paper-bottomline"><span>YOU + ME</span><span class="bottom-heart">♡</span><span>AND ALL THE IN-BETWEENS</span></div>
+      </article>
+
+      <div class="page-controls">
+        <button class="secondary-btn" id="backBtn" type="button">← <span>Back</span></button>
+        <div class="page-counter" id="pageCounter">01 <i>—</i> 07</div>
+        <button class="primary-btn next-btn" id="nextBtn" type="button"><span>Next chapter</span> →</button>
+      </div>
+      <p class="swipe-hint">little tip: you can swipe to turn the pages mwehehe<span>♡</span></p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
